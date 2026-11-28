@@ -1,7 +1,7 @@
 <h1 align="center">James Ossa</h1>
 
 <p align="center">
-  <b>AI-First Builder · Agentic AI Specialist · Financial & Business Engineer · Founder of Evolutify</b><br>
+  <b>AI Forward Deployed Engineer · Agentic AI Specialist · Founder of Evolutify</b><br>
   Claude · Claude Code · Codex · Gemini · Antigravity · Jev · multi-model and multi-agent systems<br>
   I turn business problems into AI agents, automations and web apps, built with Python, JavaScript/TypeScript and Claude.
 </p>
@@ -23,7 +23,7 @@
 
 ## 👋 About me
 
-**James Ossa** is an AI-first entrepreneur, Financial and Business Engineer, and the founder of **[Evolutify](https://evolutify.co)**, based in **Medellín, Colombia**.
+**James Ossa** is an AI Forward Deployed Engineer, AI-first entrepreneur, Financial and Business Engineer, and the founder of **[Evolutify](https://evolutify.co)**, based in **Medellín, Colombia**.
 He holds a postgraduate degree in **Innovation and Foresight** and technical training in programming logic and software development.
 Working hands-on with AI since 2023, he designs and ships AI-powered products (multi-agent systems, workflow automations and web apps),
 combining business strategy with coding in **Python** and **JavaScript/TypeScript** and AI tooling like **Claude Code** and **Codex**.
@@ -41,6 +41,20 @@ combining business strategy with coding in **Python** and **JavaScript/TypeScrip
 - 🎬 Creating **AI video and content pipelines** with Remotion and LLMs
 - 🔐 Secure by default: linters, pre-commit hooks, CI and secret scanning on every project
 - 🏆 Currently joining **hackathons** and open to collaborations
+
+## ⚙️ How I work
+
+I lead AI software projects end to end, from the business problem to production.
+
+```
+Strategy  →  Specs  →  AI-assisted build  →  Security  →  Ship & iterate
+```
+
+1. **Strategy**: understand the business problem, users and ROI before writing a line of code
+2. **Specs**: clear requirements, PRDs and architecture decisions (ADRs) that both humans and agents can follow
+3. **AI-assisted build**: Spec-Driven and Test-Driven Development with coding agents (Claude Code, Codex, Antigravity)
+4. **Security**: threat modeling, secret scanning, dependency pinning and security reviews before every release
+5. **Ship & iterate**: deploy, measure and improve, keeping project memory so every session starts with full context
 
 ## 🧠 AI expertise
 
@@ -101,12 +115,4 @@ I work across the major AI models and agentic tools, and pick the right one for 
 
 ## 🇪🇸 En español
 
-Soy **James Ossa**, Ingeniero Financiero y de Negocios con posgrado en **Innovación y Prospectiva**, emprendedor AI-first
-y fundador de **[Evolutify](https://evolutify.co)**, desde Medellín, Colombia. Trabajo con inteligencia artificial desde 2023 y tengo formación técnica en lógica de programación y desarrollo.
-Especialista en IA agéntica: Claude, Claude Code, Codex, Gemini, Antigravity y Jev, con sistemas multi-modelo y multi-agente.
-Convierto problemas de negocio en agentes de IA, automatizaciones y aplicaciones web con Python, JavaScript/TypeScript y Claude,
-para empresas y proyectos en Latinoamérica. Participo en hackatones y estoy abierto a colaborar.
-
----
-
-<p align="center"><sub>© James Ossa · <a href="https://jamesossa.com">jamesossa.com</a> · <a href="https://evolutify.co">Evolutify</a> · Medellín, Colombia</sub></p>
+Soy **James Ossa**, AI Forward Deployed Engineer, Ingeniero Financiero y de Negocios con po
