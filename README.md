@@ -1,7 +1,8 @@
 <h1 align="center">James Ossa</h1>
 
 <p align="center">
-  <b>AI-First Builder · Financial & Business Engineer · Founder of Evolutify</b><br>
+  <b>AI-First Builder · Agentic AI Specialist · Financial & Business Engineer · Founder of Evolutify</b><br>
+  Claude · Claude Code · Codex · Gemini · Antigravity · Jev · multi-model and multi-agent systems<br>
   I turn business problems into AI agents, automations and web apps, built with Python, JavaScript/TypeScript and Claude.
 </p>
 
@@ -41,6 +42,32 @@ combining business strategy with coding in **Python** and **JavaScript/TypeScrip
 - 🔐 Secure by default: linters, pre-commit hooks, CI and secret scanning on every project
 - 🏆 Currently joining **hackathons** and open to collaborations
 
+## 🧠 AI expertise
+
+I work across the major AI models and agentic tools, and pick the right one for each job.
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Claude%20API-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API">
+  <img src="https://img.shields.io/badge/OpenAI%20Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex">
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini">
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity">
+  <img src="https://img.shields.io/badge/Jev-Typed%20AI%20decisions-0F172A?style=for-the-badge" alt="Jev">
+  <img src="https://img.shields.io/badge/Workers%20AI-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers AI">
+  <img src="https://img.shields.io/badge/MCP-Model%20Context%20Protocol-0F172A?style=for-the-badge" alt="Model Context Protocol">
+</p>
+
+| Area | What I do |
+|---|---|
+| **Agentic engineering** | Multi-agent systems with Claude Code subagents, skills, hooks and MCP servers |
+| **Multi-model orchestration** | Route each task to the best model (Claude, GPT/Codex, Gemini) and use agents to cross-review each other |
+| **Context engineering** | Project memory (`CLAUDE.md`, `AGENTS.md`), reusable skills and session handoffs so agents never start from zero |
+| **Typed AI decisions** | Classification, scoring and yes/no decisions with Jev for reliable, structured outputs |
+| **AI in production** | Security gates, secret scanning, prompt-injection defenses, pinned dependencies and CI checks |
+| **AI agent OS** | Built my own private agent framework shared by all my projects: method, rules, expert subagents, skills and hooks |
+
 ## 🛠️ Tech stack
 
 **Languages**
@@ -58,12 +85,8 @@ combining business strategy with coding in **Python** and **JavaScript/TypeScrip
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,figma,obsidian" alt="Git, GitHub, GitHub Actions, VS Code, Figma, Obsidian">
 </p>
 
-**AI & agents**
+**Builders & automation**
 <p>
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code">
-  <img src="https://img.shields.io/badge/Claude%20API-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API">
-  <img src="https://img.shields.io/badge/OpenAI%20Codex-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Codex">
-  <img src="https://img.shields.io/badge/MCP-Model%20Context%20Protocol-0F172A?style=flat-square" alt="Model Context Protocol">
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright">
   <img src="https://img.shields.io/badge/Remotion-0B84F3?style=flat-square" alt="Remotion">
   <img src="https://img.shields.io/badge/Lovable-FF4F8B?style=flat-square" alt="Lovable">
@@ -80,6 +103,7 @@ combining business strategy with coding in **Python** and **JavaScript/TypeScrip
 
 Soy **James Ossa**, Ingeniero Financiero y de Negocios con posgrado en **Innovación y Prospectiva**, emprendedor AI-first
 y fundador de **[Evolutify](https://evolutify.co)**, desde Medellín, Colombia. Trabajo con inteligencia artificial desde 2023 y tengo formación técnica en lógica de programación y desarrollo.
+Especialista en IA agéntica: Claude, Claude Code, Codex, Gemini, Antigravity y Jev, con sistemas multi-modelo y multi-agente.
 Convierto problemas de negocio en agentes de IA, automatizaciones y aplicaciones web con Python, JavaScript/TypeScript y Claude,
 para empresas y proyectos en Latinoamérica. Participo en hackatones y estoy abierto a colaborar.
 
